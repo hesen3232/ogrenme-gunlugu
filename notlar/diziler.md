@@ -20,4 +20,4 @@ int main() {
 }
 ```
 ## Kaynak
-[cppreference.com - C++ Arrays](https://en.cppreference.com/w/cpp/language/array)
+[cppreference - Arrays](https://en.cppreference.com/w/cpp/language/array)

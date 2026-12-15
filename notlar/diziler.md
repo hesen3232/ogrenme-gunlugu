@@ -7,6 +7,7 @@ Programlamaya Giris dersinde elemanlari ayni turden olan verileri tek bir degisk
 Dizilerin ardindan bellekte tutuldugunu, elemanlara 0'dan baslayan indeks numaralariyla erisildigini ve sabit boyutlu tanimlandigini ogrendim.
 
 ## Örnek
+
 ```cpp
 #include <iostream>
 using namespace std;

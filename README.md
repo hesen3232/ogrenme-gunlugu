@@ -6,3 +6,4 @@ Bu depoda derslerimde ve kendi çalışmalarımda öğrendiğim konuları kısa 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 15.12.2026 | Diziler | [notlar/diziler.md](notlar/diziler.md) |
